@@ -6,8 +6,6 @@ I built it for myself with [Claude Code](https://claude.com/claude-code) and use
 
 ![Grow X screens](docs/screenshots/overview.jpg)
 
-**Want to try the idea without an iPhone build?** The web version, [Daily Routine](https://github.com/ajayramxai/daily-routine), runs in any browser: **[▶ Try it live](https://ajayramxai.github.io/daily-routine/)**.
-
 ## What it does
 
 | | |
